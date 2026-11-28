@@ -4,11 +4,11 @@ Date: 2026-11-27. Status: building. Working name, easy to change.
 
 ## What it is
 
-A true 16:9 picture on the wall from an XGIMI projector, set once and kept. The projector draws a pattern, an iPhone measures where that pattern lands on the wall in 3D, and the projector's own four-corner keystone is set to the computed result. No tape measure, no touching the wall, no photos sent anywhere. Everything runs on the projector and the phone.
+A true 16:9 picture on the wall from an XGIMI projector, set once and kept. The projector draws a pattern, an iPhone measures where that pattern lands on the wall in 3D, and the projector's own four-corner keystone is set to the computed result. Nobody measures or touches the wall, and no photo is sent anywhere. Everything runs on the projector and the phone.
 
 ## Why
 
-The first user's Horizon Pro sits at an angle to a black wall. XGIMI's auto keystone picks a bad shape there (it throws the picture toward the ceiling and fills the whole lit area), and its manual keystone lets each corner go anywhere with nothing holding the result to 16:9. He was squaring the picture by moving the projector.
+The first user's Horizon Pro sits at an angle to a black wall. XGIMI's auto keystone picks a bad shape there (it throws the picture toward the ceiling and fills the whole lit area), and its manual keystone lets each corner go anywhere with nothing holding the result to 16:9. The owner was squaring the picture by moving the projector.
 
 ## Decisions (2026-11-27)
 
@@ -54,7 +54,7 @@ Credit the first two in the README.
 
 ```
 keystone-lock/
-  projector/   Android app (plain Java, no Gradle, same build style as projector-launcher)
+  projector/   Android app (plain Java, no Gradle)
   ios/         iPhone app (SwiftUI + ARKit)
   ios/Core/    KeystoneCore, a pure Swift package with the geometry. Runs under `swift test` on a Mac
   docs/
@@ -125,7 +125,7 @@ Not done: large moves (hundreds of steps) through the firmware window, the firmw
 
 ## Second round, 2026-11-27: dots replace code corners
 
-The owner after the `Fit.keepCurrent` build: "much better still not perfect, corners don't look right and it took a few tries". He suspected the glow of the white QR cards. Three causes were addressed together:
+The owner after the `Fit.keepCurrent` build: "much better still not perfect, corners don't look right and it took a few tries". They suspected the glow of the white QR cards. Three causes were addressed together:
 
 - **Glow.** Nine white cards lit about a third of the picture. The pattern is now five grey codes (corners and centre) and about 95 light-grey dots on black: 12% of the light of an all-white picture.
 - **Imprecise corners.** Vision placed some QR corners 3 to 4 pixels off even on a clean screenshot, always the same corners, so averaging frames did not help. The codes now only give the rough layout. The measured points are the dots, each located by its brightness-weighted centre (`DotFinder`), which a test shows holds within 0.15 pixel under threefold overexposure.
@@ -139,7 +139,7 @@ If the result is still off after this, the agreement figure says where to look. 
 
 ## Third round, 2026-11-27: the picture is placed by hand, the shape stays locked
 
-The owner: "the image may be perfectly calibrated but my walls and the projector screen may not be". Level to gravity is the wrong target when the screen hangs a little off. So:
+The owner: "the image may be perfectly calibrated but my walls and the projector screen may not be". Level to gravity is the wrong target when the screen hangs a little off, so the picture is now placed by hand:
 
 - `Placement` (centre, width, tilt) describes the picture. `Solver.place` turns any placement into keystone corners from the stored panel-to-wall map, with no new measurement. It refuses a placement that leaves the lit area.
 - The phone has Tilt, Size and Move controls after a calibration. Steps are 0.1 degree, 1% of width and 0.5% of width. Taps are gathered for 0.9 seconds and sent as one move, since each move costs the projector a few seconds.

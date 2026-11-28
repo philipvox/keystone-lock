@@ -2,11 +2,11 @@
 
 A true 16:9 picture from an XGIMI projector that sits at an angle to the wall, set once and kept.
 
-The projector draws a pattern. An iPhone measures where the pattern lands on the wall in 3D. The projector's own four-corner keystone is then set so the picture stays where you put it, at about the size you had it, but level and exactly 16:9. You do not measure anything, touch the wall, or send a photo anywhere. Everything runs on the projector and the phone, over your home network.
+The projector draws a pattern. An iPhone measures where the pattern lands on the wall in 3D. The projector's own four-corner keystone is then set so the picture stays where you put it, at about the size you had it, but level and exactly 16:9. You do not measure or touch the wall, and no photo is sent anywhere. Everything runs on the projector and the phone, over your home network.
 
 ## Status
 
-Early. Built and tested on one projector:
+This is an early version, built and tested on one projector:
 
 | | |
 |---|---|
@@ -68,11 +68,11 @@ Open `ios/KeystoneLock.xcodeproj` in Xcode. Under Signing & Capabilities pick yo
 
 ## Good to know
 
-- Network debugging on Android TV has no password. Anyone on your Wi-Fi can connect to the projector while it is on. Use it on a network you trust.
+- Network debugging on Android TV has no password, so anyone on your Wi-Fi can connect to the projector while it is on. Use it on a network you trust.
 - The projector app listens on port 8765 only while its screen is open, and every request needs the token shown in the pattern.
-- It fixes the picture you have. It does not grow it to fill the wall. Put the picture roughly where and how big you want it first, with XGIMI's own zoom or manual keystone, then run this to square it.
+- It squares the picture you have and leaves its size about the same. Put the picture roughly where and how big you want it first, with XGIMI's own zoom or manual keystone, then run this to square it.
 - If the picture already reaches the edge of what the projector can light, the result is shrunk about its centre until it fits.
-- Keystone is digital. It costs some sharpness and brightness. A physically square projector needs none.
+- Keystone correction is digital, so it costs some sharpness and brightness. A projector that sits square to the wall needs none.
 
 ## Layout
 
