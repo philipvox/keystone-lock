@@ -1,0 +1,41 @@
+# Xcode project definition. Regenerate KeystoneLock.xcodeproj with: xcodegen generate
+name: KeystoneLock
+options:
+  bundleIdPrefix: dev.keystonelock
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+packages:
+  KeystoneCore:
+    path: Core
+targets:
+  KeystoneLock:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    dependencies:
+      - package: KeystoneCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Keystone Lock
+        CFBundleShortVersionString: "0.2"
+        CFBundleVersion: "2"
+        UILaunchScreen: {}
+        UIRequiredDeviceCapabilities: [arkit]
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: The camera measures where the projector's pattern lands on your wall. Nothing is recorded or sent anywhere.
+        NSLocalNetworkUsageDescription: Keystone Lock talks to your projector over your home network to set the picture's corners.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.keystonelock.ios
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

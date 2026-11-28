@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4FC8FE204A6DCB9915244FB5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4647403F2DDF455280E4096C /* Assets.xcassets */; };
+		7E28138A4010D501069BC82E /* FrameProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AD476FCBAC5F0BE37E0EBF /* FrameProcessor.swift */; };
+		81B7787FC77CA1E30F42B50C /* ProjectorClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09E47F59067EC57C98C9566 /* ProjectorClient.swift */; };
+		9044596616B9E2C72BBECED2 /* KeystoneCore in Frameworks */ = {isa = PBXBuildFile; productRef = A79EC05F09093196C851A63F /* KeystoneCore */; };
+		B264F033ACD0B95B81BC95F0 /* KeystoneLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300EE1EF350DEDACF903BF1B /* KeystoneLockApp.swift */; };
+		BB298DCBBD5F3EF9780BC795 /* Calibrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B330C05689C87082A2741EF /* Calibrator.swift */; };
+		EBD053561A2041073CCCCB08 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1EB125198D633D88BFA2402 /* ContentView.swift */; };
+		FA8A6506E298A7BD03DE812D /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70576EEF4835A9565E4F365A /* CameraView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B330C05689C87082A2741EF /* Calibrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calibrator.swift; sourceTree = "<group>"; };
+		300EE1EF350DEDACF903BF1B /* KeystoneLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeystoneLockApp.swift; sourceTree = "<group>"; };
+		42AD476FCBAC5F0BE37E0EBF /* FrameProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameProcessor.swift; sourceTree = "<group>"; };
+		4647403F2DDF455280E4096C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		70576EEF4835A9565E4F365A /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		A09E47F59067EC57C98C9566 /* ProjectorClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectorClient.swift; sourceTree = "<group>"; };
+		A2230897C4E7C60845BD38DE /* KeystoneLock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KeystoneLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1EB125198D633D88BFA2402 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E8825EE9D3EAAF6C45158BE3 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = Core; sourceTree = SOURCE_ROOT; };
+		FE03B0EA205B394DEB116F51 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0431859F2559907355959C66 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9044596616B9E2C72BBECED2 /* KeystoneCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		237E758822DF8404D22F9241 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E8825EE9D3EAAF6C45158BE3 /* Core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		29A581303599D62C4A73C033 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2230897C4E7C60845BD38DE /* KeystoneLock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2D224962D496D310F2D21530 = {
+			isa = PBXGroup;
+			children = (
+				C3D56C181F18556C18BFE827 /* App */,
+				237E758822DF8404D22F9241 /* Packages */,
+				29A581303599D62C4A73C033 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3D56C181F18556C18BFE827 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4647403F2DDF455280E4096C /* Assets.xcassets */,
+				1B330C05689C87082A2741EF /* Calibrator.swift */,
+				70576EEF4835A9565E4F365A /* CameraView.swift */,
+				B1EB125198D633D88BFA2402 /* ContentView.swift */,
+				42AD476FCBAC5F0BE37E0EBF /* FrameProcessor.swift */,
+				FE03B0EA205B394DEB116F51 /* Info.plist */,
+				300EE1EF350DEDACF903BF1B /* KeystoneLockApp.swift */,
+				A09E47F59067EC57C98C9566 /* ProjectorClient.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		82F27C51FF6DF272AFEE611C /* KeystoneLock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 675107E7B33B046CDB862267 /* Build configuration list for PBXNativeTarget "KeystoneLock" */;
+			buildPhases = (
+				CC71485E149C81B1CA8A9B5F /* Sources */,
+				325A51448D59D07B6EB3AF4D /* Resources */,
+				0431859F2559907355959C66 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeystoneLock;
+			packageProductDependencies = (
+				A79EC05F09093196C851A63F /* KeystoneCore */,
+			);
+			productName = KeystoneLock;
+			productReference = A2230897C4E7C60845BD38DE /* KeystoneLock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04436EBCAF35D0A435581E43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					82F27C51FF6DF272AFEE611C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E5CCFC2B0E7C61BB6C362726 /* Build configuration list for PBXProject "KeystoneLock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2D224962D496D310F2D21530;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1B09EFC013FE6211B03E5511 /* XCLocalSwiftPackageReference "Core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 29A581303599D62C4A73C033 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				82F27C51FF6DF272AFEE611C /* KeystoneLock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		325A51448D59D07B6EB3AF4D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FC8FE204A6DCB9915244FB5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC71485E149C81B1CA8A9B5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB298DCBBD5F3EF9780BC795 /* Calibrator.swift in Sources */,
+				FA8A6506E298A7BD03DE812D /* CameraView.swift in Sources */,
+				EBD053561A2041073CCCCB08 /* ContentView.swift in Sources */,
+				7E28138A4010D501069BC82E /* FrameProcessor.swift in Sources */,
+				B264F033ACD0B95B81BC95F0 /* KeystoneLockApp.swift in Sources */,
+				81B7787FC77CA1E30F42B50C /* ProjectorClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		219A952AD346A92C10067419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		47EB650A6D5EE965F3DF9644 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.keystonelock.ios;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9A699CAA78FC951679588D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B842C3E9530F3386B285DC42 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.keystonelock.ios;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		675107E7B33B046CDB862267 /* Build configuration list for PBXNativeTarget "KeystoneLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47EB650A6D5EE965F3DF9644 /* Debug */,
+				B842C3E9530F3386B285DC42 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5CCFC2B0E7C61BB6C362726 /* Build configuration list for PBXProject "KeystoneLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				219A952AD346A92C10067419 /* Debug */,
+				9A699CAA78FC951679588D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1B09EFC013FE6211B03E5511 /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A79EC05F09093196C851A63F /* KeystoneCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeystoneCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 04436EBCAF35D0A435581E43 /* Project object */;
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The projector's raw, skewed throw in grey, and the true 16:9 picture inside it in white. -->
+  <rect width="1024" height="1024" fill="#0E0F11"/>
+  <polygon points="118,236 930,150 886,874 162,776" fill="#34383E"/>
+  <rect x="212" y="343" width="600" height="337.5" rx="10" fill="#FFFFFF"/>
+</svg>
