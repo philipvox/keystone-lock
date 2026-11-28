@@ -92,7 +92,7 @@ Wall coordinates: normal `n` from the fitted plane, up from gravity projected in
 - `K`: the current keystone warp, framebuffer rectangle to the four stored panel corners.
 - `H_pw = H_fw * K^-1`: panel to wall, the projector's raw throw. Independent of the current correction.
 - Lit area: `H_pw` applied to the full 3840 x 2160 panel.
-- Target (default, `Fit.keepCurrent`): a level 16:9 rectangle at the current picture's centre, with width `(meanWidth + meanHeight * 16/9) / 2`, shrunk about its centre if it reaches past the lit area. The owner, 2026-11-27, after the first real run made the picture far too big: "it should fix what you already have to be the right aspect ratio".
+- Target (default, `Fit.keepCurrent`): a level 16:9 rectangle at the current picture's centre, with width `(meanWidth + meanHeight * 16/9) / 2`, shrunk about its centre if it reaches past the lit area. The owner, 2026-11-27, after the first run on the wall made the picture far too big: "it should fix what you already have to be the right aspect ratio".
 - Target (`Fit.largest`, kept in the core but not offered in the app): the largest level 16:9 rectangle inside the lit area, a 3-variable linear program with 16 constraints solved by enumerating vertices.
 - New corners: `H_pw^-1` of the target's corners, rounded to the step grid (6, 3).
 - Check after applying: measure again, and report level error (degrees), aspect error (percent) and corner right-angle error.
@@ -101,7 +101,7 @@ Wall coordinates: normal `n` from the fitted plane, up from gravity projected in
 
 - The restore point is saved before the first key press and never overwritten.
 - `Menu` is never sent. Corners are range-checked to the panel before any press.
-- After applying, the corners are read back from the log. A mismatch is reported, not hidden.
+- After applying, the corners are read back from the log. A mismatch is reported to the phone.
 - The HTTP server only listens while the calibration screen is open, and needs the token that is only visible on the wall.
 
 ## State on 2026-11-27
@@ -117,7 +117,7 @@ Verified on the Horizon Pro:
 
 Verified on the Mac: 23 tests in `ios/Core`, including a simulated angled projector, corner matching with rotated detections, and placing corners on a wall from moving camera frames.
 
-First real run, 2026-11-27, iPhone 17 Pro: the app found the pattern, connected, measured, applied and checked without errors. The owner's verdict was that it works but made the picture far too big, which led to `Fit.keepCurrent`. The measured numbers from that run were not recorded.
+First run on the wall, 2026-11-27, iPhone 17 Pro: the app found the pattern, connected, measured, applied and checked without errors. The owner's verdict was that it works but made the picture far too big, which led to `Fit.keepCurrent`. The measured numbers from that run were not recorded.
 
 Still to confirm on the wall: that the result looks level and 16:9 to the eye. The order to check is: QR codes read at viewing distance, depth points returned on the black wall, the wall's fitted angle, then the size and direction of the proposed corner moves before applying anything.
 
