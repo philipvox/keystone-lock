@@ -8,13 +8,8 @@
   <rect width="320" height="180" fill="url(#bg)"/>
   <svg x="16" y="34" width="112" height="112" viewBox="84 100 892 840">
     <defs>
-      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0.3">
-        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.04"/>
-        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
-      </linearGradient>
       <filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
     </defs>
-    <polygon points="84,268 960,118 912,918 140,790" fill="url(#beam)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6" stroke-linejoin="round"/>
     <rect x="212" y="347" width="600" height="337.5" rx="14" fill="#FFFFFF" opacity="0.34" filter="url(#glow)"/>
     <rect x="212" y="347" width="600" height="337.5" rx="14" fill="#FFFFFF"/>
     <g fill="none" stroke="#FF5A36" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">

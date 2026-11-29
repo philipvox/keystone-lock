@@ -1,15 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <!-- Keystone Lock. The projector's raw, skewed throw as a faint beam; the
-       true 16:9 picture inside it, glowing as projected light does; orange
-       brackets lock its corners. -->
+  <!-- Keystone Lock. A true 16:9 picture, glowing as projected light does,
+       with orange brackets locking its corners. -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#20242B"/>
       <stop offset="1" stop-color="#07080A"/>
-    </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0.3">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.04"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
     </linearGradient>
     <linearGradient id="picture" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
@@ -20,8 +15,6 @@
     </filter>
   </defs>
   <rect width="1024" height="1024" fill="url(#bg)"/>
-  <polygon points="84,268 960,118 912,918 140,790" fill="url(#beam)"
-           stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="4" stroke-linejoin="round"/>
   <rect x="212" y="347" width="600" height="337.5" rx="14" fill="#FFFFFF" opacity="0.34" filter="url(#glow)"/>
   <rect x="212" y="347" width="600" height="337.5" rx="14" fill="url(#picture)"/>
   <g fill="none" stroke="#FF5A36" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
