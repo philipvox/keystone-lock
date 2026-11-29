@@ -1,3 +1,5 @@
+<img src="docs/images/icon.png" width="128" alt="Keystone Lock icon: a white 16:9 rectangle with orange corner brackets">
+
 # Keystone Lock
 
 A true 16:9 picture from an XGIMI projector that sits at an angle to the wall, set once and kept.
@@ -27,6 +29,10 @@ Other XGIMI models may work if their firmware has the same "Precise Correction" 
 XGIMI's auto keystone uses a camera beside the lens. From there a skewed picture looks almost square, so the projector has little to go on, and on a dark wall it has less. Its manual keystone lets you drag each corner anywhere, with nothing holding the result to 16:9. A phone a few metres back sees the skew plainly, and with LiDAR it knows the wall's angle and which way is down.
 
 ## How it works
+
+![The calibration pattern the projector shows: five grey QR codes and a grid of light dots on black](docs/images/pattern.png)
+
+The pattern the projector shows. The codes tell the phone roughly where everything is. The dots are what it measures.
 
 1. The projector app shows five QR codes and a grid of dots at known screen positions. The middle code carries the projector's address and a one-time token.
 2. The iPhone app reads the codes with Vision to learn roughly where everything is, then finds the centre of each dot, which can be located far more exactly than a code's corner. ARKit tracks the room. LiDAR depth points across the pattern are fitted to a plane, which is the wall. Each dot's line of sight is intersected with that plane.
@@ -82,6 +88,7 @@ Open `ios/KeystoneLock.xcodeproj` in Xcode. Under Signing & Capabilities pick yo
 | `ios/App/` | iPhone app, SwiftUI and ARKit |
 | `ios/Core/` | KeystoneCore, the geometry as a pure Swift package |
 | `art/` | Icon and TV banner sources (SVG) |
+| `docs/images/` | Pictures used in this README |
 | `docs/design.md` | Design notes and the facts measured on the Horizon Pro |
 
 ## Tests
