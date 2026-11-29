@@ -1,8 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
-  <rect width="320" height="180" fill="#0E0F11"/>
-  <g transform="translate(22,46) scale(0.086)">
-    <polygon points="118,236 930,150 886,874 162,776" fill="#34383E"/>
-    <rect x="212" y="343" width="600" height="337.5" rx="10" fill="#FFFFFF"/>
-  </g>
-  <text x="118" y="98" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="25" fill="#E6E8EB">Keystone Lock</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20242B"/>
+      <stop offset="1" stop-color="#07080A"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <svg x="16" y="34" width="112" height="112" viewBox="84 100 892 840">
+    <defs>
+      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0.3">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      </linearGradient>
+      <filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    </defs>
+    <polygon points="84,268 960,118 912,918 140,790" fill="url(#beam)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="212" y="347" width="600" height="337.5" rx="14" fill="#FFFFFF" opacity="0.34" filter="url(#glow)"/>
+    <rect x="212" y="347" width="600" height="337.5" rx="14" fill="#FFFFFF"/>
+    <g fill="none" stroke="#FF5A36" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M168,404 V303 H269"/><path d="M755,303 H856 V404"/>
+      <path d="M856,628 V728 H755"/><path d="M269,728 H168 V628"/>
+    </g>
+  </svg>
+  <text x="140" y="99" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="24" fill="#E6E8EB">Keystone Lock</text>
 </svg>
